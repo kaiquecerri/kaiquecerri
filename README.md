@@ -20,8 +20,8 @@
 
 ```bash
 💡 Languages: JavaScript | TypeScript | HTML | CSS | Java | Python
-⚙️ Backend: Node.js | Express
-🧩 Frontend: React | EJS 
+⚙️ Backend: Node.js | Express | Django
+🧩 Frontend: React | EJS | Tailwind
 🎮 Game Dev: GameMaker
 🛠️ Tools: Git | GitHub
 ```
