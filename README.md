@@ -18,15 +18,20 @@
 
 ## 🛠️ Tech Stack
 
-**Backend:** Python · Django · Node.js · Express
+**Backend:** Python · FastAPI · Django · Node.js · Express · PostgreSQL
 
-**Frontend:** JavaScript · TypeScript · React · HTML · CSS · Tailwind
+**Frontend:** JavaScript · TypeScript · Vue · React · HTML · CSS · Tailwind
 
-**Other:** Java · Git · GitHub
+**Other:** Docker · AWS · GitHub Actions · Java · Git · GitHub
 
 ---
 
 ## 🚀 Featured Projects
+
+### ⚽ Sport Agora (rewrite), [Repo](https://github.com/kaiquecerri/sportagora-rewrite) · [Live](https://sportagora-cerri.duckdns.org)
+Sports events platform: find events, book free or paid tickets, enter with a QR code, and organize your own events. A complete rewrite of [the original course project](https://github.com/SportAgora/SportAgoraWebSite) (EJS, Express, MySQL), built to learn AWS and give the idea a new life, now deployed with HTTPS.
+**Highlights:** waitlist, organizer dashboard, offline check-in, PT/EN/ES interface, 640+ backend tests with 95%+ coverage and CI.
+**Stack:** FastAPI, PostgreSQL, Vue 3, TypeScript, Tailwind, Docker, AWS (EC2 + S3), GitHub Actions
 
 ### 🔗 URL Shortener, [Repo](https://github.com/kaiquecerri/url-shortner)
 Django-based URL shortener. *(Add: main features, e.g. redirects, click tracking, auth.)*
@@ -39,10 +44,6 @@ Full-stack personal finance manager built with React and Express.
 ### 📞 Ticket Service System, [Repo](https://github.com/kaiquecerri/ticket-service)
 Web app for managing ticket-based customer service.
 **Stack:** React, Vite
-
-### ⚽ SportAgora, [Repo](https://github.com/SportAgora/SportAgoraWebSite)
-Sports event platform, developed as a final course project.
-**Stack:** *EJS, Express, MySQL*
 
 ### 🌱 Barueri Eco Quest, [Repo](https://github.com/kaiquecerri/Barueri-Eco-Quest)
 Educational game about urban cleanliness and environmental awareness.
