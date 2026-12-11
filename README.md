@@ -56,6 +56,7 @@ Automation, data analysis and AI applications in Python.
 
 ## 🌐 Connect with me
 
+- 🌐 [Portfolio & blog](https://kaiquecerri.github.io/portfolio/)
 - 💼 [LinkedIn](https://br.linkedin.com/in/kaique-cerri-fialho)
 - 🐙 [GitHub](https://github.com/kaiquecerri)
 
