@@ -34,22 +34,22 @@ Sports events platform: find events, book free or paid tickets, enter with a QR 
 **Stack:** FastAPI, PostgreSQL, Vue 3, TypeScript, Tailwind, Docker, AWS (EC2 + S3), GitHub Actions
 
 ### 🔗 URL Shortener, [Repo](https://github.com/kaiquecerri/url-shortner)
-Django-based URL shortener. *(Add: main features, e.g. redirects, click tracking, auth.)*
+URL shortener with sign-up and login: each user creates, edits and deletes their own links, with custom slugs and automatic redirects. Includes the Django admin panel.
 **Stack:** Python, Django
 
 ### ⚛️ Cash Manager, [Repo](https://github.com/kaiquecerri/cashmanager)
-Full-stack personal finance manager built with React and Express.
-**Stack:** React, Express, Node.js
+Personal finance manager with JWT login, transactions and categories.
+**Stack:** React, TypeScript, Tailwind, Express, MySQL
 
 ### 📞 Ticket Service System, [Repo](https://github.com/kaiquecerri/ticket-service)
-Web app for managing ticket-based customer service.
+Queue ticket system: generates tickets and calls them in order, for stores, clinics and service desks.
 **Stack:** React, Vite
 
 ### 🌱 Barueri Eco Quest, [Repo](https://github.com/kaiquecerri/Barueri-Eco-Quest)
-Educational game about urban cleanliness and environmental awareness.
+2D platformer about urban cleanliness and environmental awareness.
 **Stack:** GameMaker
 
-### 📊 Python Automation, [Repo](https://github.com/kaiquecerri/sistema-vendas)
+### 📊 Python Automation, [Repo](https://github.com/kaiquecerri/python-automation-training) · [Live app](https://sistema-vendas-cerri.streamlit.app/)
 Automation, data analysis and AI applications in Python.
 
 ---
